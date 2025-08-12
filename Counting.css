@@ -1,0 +1,18 @@
+.box{
+    border: 2px solid black;
+    padding:10px;
+    position:absolute;                                   /* position center start*/
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);                     /* position center end*/
+    width: 300px;
+    height: 200px;
+    display: flex;                                                    /*count & click center start*/
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;                                                 /*count & click center end*/
+}
+button{
+    background-color: rgb(74, 74, 205);
+    color: white;
+}
